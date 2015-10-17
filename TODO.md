@@ -1,8 +1,8 @@
 * Python 2 compatibility
 * Add special cases for
-  * methods that don't return `response` key (or JSON at all)
+  * methods that don't return `response` key (or JSON at all) (may be handled dynamically)
   * methods that are (not) suitable for `reqn`
-  * different max `count` in methods supporing `reqn`
+  * different max `count` in methods supporing `reqn` (may be handled dynamically)
   * errors allowing to recover (if any)
 * Authorisation
   * Print text of errors from login pages
